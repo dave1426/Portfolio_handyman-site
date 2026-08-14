@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QTP Handyman | Home Repairs & Maintenance Cape Town</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        handymanOrange: '#F97316',
+                        handymanGray: '#374151',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-handymanGray flex items-center gap-2">
+                <i class="fa-solid fa-wrench text-handymanOrange"></i> QTP HANDYMAN
+            </a>
+            <a href="https://wa.me/27837327440?text=Hi%20QTP,%20I%20need%20handyman%20help" target="_blank" class="bg-handymanOrange hover:bg-orange-600 text-white px-5 py-2 rounded-full text-sm font-bold">
+                <i class="fa-brands fa-whatsapp mr-1"></i> Call Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative pt-24 pb-20 px-6 bg-gradient-to-r from-orange-50 to-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="bg-handymanOrange/10 text-handymanOrange px-4 py-1.5 rounded-full text-xs font-bold uppercase mb-4 inline-block">24hr Emergency Service</span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4">Fix It <span class="text-handymanOrange">Fast</span>. Fix It Right.</h1>
+            <p class="text-lg text-gray-600 mb-8">Plumbing, Electrical, Carpentry, Painting & General Repairs. No job too small.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/27837327440" target="_blank" class="bg-handymanOrange hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-full shadow-lg">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> WhatsApp +27 83 732 7440
+                </a>
+                <a href="#services" class="bg-white border-2 border-handymanGray px-8 py-4 rounded-full font-semibold">View Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">What We Fix</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-6 border-l-4 border-handymanOrange bg-orange-50 rounded">
+                    <i class="fa-solid fa-faucet text-2xl text-handymanOrange mb-3"></i>
+                    <h3 class="font-bold mb-1">Plumbing</h3>
+                    <p class="text-sm text-gray-600">Leaks, geysers, blocked drains</p>
+                </div>
+                <div class="p-6 border-l-4 border-handymanOrange bg-orange-50 rounded">
+                    <i class="fa-solid fa-bolt text-2xl text-handymanOrange mb-3"></i>
+                    <h3 class="font-bold mb-1">Electrical</h3>
+                    <p class="text-sm text-gray-600">Lights, plugs, DB board, COC</p>
+                </div>
+                <div class="p-6 border-l-4 border-handymanOrange bg-orange-50 rounded">
+                    <i class="fa-solid fa-hammer text-2xl text-handymanOrange mb-3"></i>
+                    <h3 class="font-bold mb-1">Carpentry</h3>
+                    <p class="text-sm text-gray-600">Doors, cupboards, shelves</p>
+                </div>
+                <div class="p-6 border-l-4 border-handymanOrange bg-orange-50 rounded">
+                    <i class="fa-solid fa-paint-roller text-2xl text-handymanOrange mb-3"></i>
+                    <h3 class="font-bold mb-1">Painting</h3>
+                    <p class="text-sm text-gray-600">Interior & Exterior</p>
+                </div>
+                <div class="p-6 border-l-4 border-handymanOrange bg-orange-50 rounded">
+                    <i class="fa-solid fa-toilet text-2xl text-handymanOrange mb-3"></i>
+                    <h3 class="font-bold mb-1">Bathroom Upgrades</h3>
+                    <p class="text-sm text-gray-600">Tiles, showers, taps</p>
+                </div>
+                <div class="p-6 border-l-4 border-handymanOrange bg-orange-50 rounded">
+                    <i class="fa-solid fa-tools text-2xl text-handymanOrange mb-3"></i>
+                    <h3 class="font-bold mb-1">General Repairs</h3>
+                    <p class="text-sm text-gray-600">If it's broken, we fix it</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="py-16 px-6 bg-handymanGray text-white text-center">
+        <h2 class="text-3xl font-bold mb-6">Why Homeowners Trust Us</h2>
+        <div class="grid sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            <div><i class="fa-solid fa-clock text-handymanOrange text-2xl mb-2"></i><p><b>Same Day Service</b></p></div>
+            <div><i class="fa-solid fa-handshake text-handymanOrange text-2xl mb-2"></i><p><b>Upfront Pricing</b></p></div>
+            <div><i class="fa-solid fa-star text-handymanOrange text-2xl mb-2"></i><p><b>5-Star Reviews</b></p></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-gray-500 text-sm">
+        &copy; 2026 QTP Handyman Services | <a href="https://wa.me/27837327440" class="hover:text-handymanOrange"><i class="fa-brands fa-whatsapp"></i> +27 83 732 7440</a>
+    </footer>
+</body>
+  </html>
